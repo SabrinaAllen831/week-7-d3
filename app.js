@@ -1,7 +1,5 @@
 "strict";
-
 console.log("Loading app.js");
-
 const output = document.getElementById("output");
 const inputArea = document.getElementById("inputArea");
 const prompt = document.getElementById("prompt");
